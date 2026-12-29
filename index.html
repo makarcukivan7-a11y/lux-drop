@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>LUX DROP</title><script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <header><div class="brand">LUX <span>DROP</span></div><div class="balance">✦ <b id="points">0</b></div></header>
+  <main>
+    <section id="home" class="page active">
+      <div class="hero"><div class="eyebrow">WELCOME TO</div><h1>LUX DROP</h1><p>Играй. Собирай. Открывай новое.</p><div class="hero-orb">✦</div></div>
+      <div class="daily panel"><div><small>ЕЖЕДНЕВНАЯ НАГРАДА</small><h3>Бесплатный бонус</h3><p>Фиксированная награда: 1 виртуальная монета</p></div><button id="dailyBtn">Забрать</button></div>
+      <div class="section-title">Быстрый доступ</div><div class="tiles">
+        <button class="tile" data-page="race"><i>🚗</i><b>RACE</b><small>Увернись от машин</small></button>
+        <button class="tile" data-page="cow"><i>🐄</i><b>КОРОВКА</b><small>Лови бонусы</small></button>
+        <button class="tile" data-page="cases"><i>📦</i><b>КЕЙСЫ</b><small>30 коллекций</small></button>
+        <button class="tile" data-page="inventory"><i>🎒</i><b>ИНВЕНТАРЬ</b><small>Твои предметы</small></button>
+      </div>
+    </section>
+    <section id="race" class="page">
+      <div class="section-title">🚗 RACE</div><p class="muted">Переключай полосы и избегай машин. Игра на реакцию, без ставок.</p>
+      <div class="race-wrap"><div class="road" id="road"><div class="lane-line one"></div><div class="lane-line two"></div><div id="player" class="car player">🚙</div><div id="obstacle" class="car obstacle">🚗</div></div></div>
+      <div class="race-info"><span>Счёт: <b id="score">0</b></span><span>Рекорд: <b id="best">0</b></span></div>
+      <div class="controls"><button id="left">←</button><button id="raceStart">СТАРТ</button><button id="right">→</button></div><p id="raceMsg" class="muted center">Нажми «Старт».</p>
+    </section>
+    <section id="cow" class="page">
+      <div class="section-title">🐄 КОРОВКА</div><div class="cow-panel panel"><div class="cow-art">🐄</div><h2>Поймай момент!</h2><p class="muted">Нажимай на коровку, чтобы набрать игровой счёт.</p><div class="cow-score">Счёт: <b id="cowScore">0</b></div><button id="cowTap" class="primary">МУУ! +1</button></div>
+    </section>
+    <section id="cases" class="page">
+      <div class="section-title">📦 КОЛЛЕКЦИИ</div><p class="muted">30 карточек с заранее указанными предметами. Это не случайные платные кейсы.</p><div id="caseList" class="case-list"></div>
+    </section>
+    <section id="inventory" class="page"><div class="section-title">🎒 ИНВЕНТАРЬ</div><div id="inventoryList" class="panel muted">Пока пусто.</div></section>
+    <section id="profile" class="page"><div class="section-title">👤 ПРОФИЛЬ</div><div class="panel profile"><div class="avatar">✦</div><h2 id="username">Игрок</h2><p class="muted">LUX DROP member</p><div class="stat"><span>Виртуальные монеты</span><b id="profilePoints">0</b></div><div class="stat"><span>Предметов</span><b id="itemCount">0</b></div></div></section>
+  </main>
+  <nav><button class="nav active" data-page="home">⌂<small>Главная</small></button><button class="nav" data-page="race">🚗<small>Race</small></button><button class="nav" data-page="cases">▣<small>Коллекции</small></button><button class="nav" data-page="inventory">🎒<small>Склад</small></button><button class="nav" data-page="profile">☺<small>Профиль</small></button></nav>
+</div>
+<div id="toast" class="toast"></div>
+<script src="/static/app.js"></script>
+</body></html>
